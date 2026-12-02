@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SentinelaLog | Sophia Sampaio Morais</title>
+    <meta name="description" content="SentinelaLog: sistema em Python para controlar o acesso a um laboratório, com registro de acessos e auditoria.">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site">
+      <div class="container bar">
+        <a class="logo" href="index.html">Sophia Morais</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <nav aria-label="Principal">
+          <ul id="menu">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="projetos-1.html">Projetos 1</a></li>
+            <li><a href="sentinelalog.html" aria-current="page">SentinelaLog</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-head wave">
+        <div class="container">
+          <h1>SentinelaLog</h1>
+          <p class="lead">Sistema em Python que controla quem entra em um laboratório, com registro de acessos e auditoria.</p>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <h2>O que ele faz</h2>
+          <div class="grid">
+            <article class="card">
+              <h3>Login e usuários</h3>
+              <p>Permite cadastrar, consultar, editar e remover usuários (CRUD), e o acesso ao sistema exige login.</p>
+            </article>
+            <article class="card">
+              <h3>Registro de acessos</h3>
+              <p>Toda entrada no laboratório é registrada, deixando claro quem acessou e em que momento.</p>
+            </article>
+            <article class="card">
+              <h3>Auditoria</h3>
+              <p>As ações realizadas no sistema são guardadas em um histórico, que pode ser revisado depois.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="sand">
+        <div class="container split">
+          <article>
+            <h2>Cuidados com a segurança</h2>
+            <ul>
+              <li><strong>Matrícula mascarada:</strong> as telas mostram só os dois primeiros caracteres da matrícula (como <code>20******</code>), protegendo o número completo.</li>
+              <li><strong>Verificador de força de senhas:</strong> ao cadastrar ou trocar a senha, o sistema checa se ela consta em uma lista de senhas comuns e se atende a critérios de segurança.</li>
+              <li><strong>Agente de matrículas:</strong> um módulo gera as matrículas e, por enquanto, funciona com regras fixas.</li>
+            </ul>
+            <h2>Próximo passo</h2>
+            <p>Fazer o agente de matrículas usar inteligência artificial para gerar as matrículas, no lugar das regras fixas. Assim, o projeto passa a unir cibersegurança e IA, uma área que quero explorar.</p>
+          </article>
+          <aside aria-label="Ficha do projeto">
+            <h2>Ficha do projeto</h2>
+            <dl>
+              <dt>Linguagem</dt>
+              <dd>Python</dd>
+              <dt>Tipo</dt>
+              <dd>Projeto didático</dd>
+              <dt>Cenário</dt>
+              <dd>Controle de acesso a um laboratório</dd>
+              <dt>Áreas</dt>
+              <dd>Cibersegurança e inteligência artificial</dd>
+              <dt>Código</dt>
+              <dd><!-- EDITE: coloque o link do seu repositório --><a href="https://github.com/">Repositório no GitHub</a></dd>
+            </dl>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; <span id="ano">2026</span> Sophia Sampaio Morais. Feito com HTML, CSS e JavaScript.</p>
+    </footer>
+  </body>
+</html>
